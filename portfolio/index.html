@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Devnandini Soni | Portfolio</title>
+  <meta name="description" content="Portfolio of Devnandini Soni, First-Year B.Tech CSE student at Indira University.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- LOGO PLACEHOLDER: to use your own logo, replace the span below with
+           <img src="images/logo.png" alt="Devnandini Soni logo" class="logo-img"> -->
+      <a href="#home" class="logo" aria-label="Devnandini Soni - home">
+        <span class="logo-mark" aria-hidden="true">DS</span>
+        <span class="logo-text">Devnandini Soni</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HOME ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-kicker">First-Year B.Tech CSE &middot; Semester I</p>
+          <h1>Devnandini Soni</h1>
+          <p class="hero-lead">
+            I am a tech passionate person with hobbies in sports.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View my project</a>
+            <a class="btn btn-outline" href="#contact">Contact me</a>
+          </div>
+        </div>
+
+        <!-- PROFILE PHOTO PLACEHOLDER: replace the div with
+             <img src="images\profile.jpeg" alt="Photo of Devnandini Soni" class="photo-img"> -->
+        <div class="photo-frame">
+            <img src="images/profile.jpeg" alt="Photo of Devnandini Soni" class="photo-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ME ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-grid">
+          <p class="about-text">
+            I am Devnandini Soni, a first-year B.Tech Computer Science and Engineering student
+            in Semester I at Indira University. I am a tech passionate person with hobbies in sports.
+          </p>
+          <dl class="facts">
+            <div><dt>Name</dt><dd>Devnandini Soni</dd></div>
+            <div><dt>Course</dt><dd>B.Tech CSE (First Year)</dd></div>
+            <div><dt>Semester</dt><dd>Semester I</dd></div>
+            <div><dt>University</dt><dd>Indira University</dd></div>
+            <div><dt>Hobbies</dt><dd>Sports</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <p class="section-intro">Technical skills I am building during my first semester.</p>
+        <ul class="skill-list">
+          <li class="skill-card"><h3>C Programming</h3></li>
+          <li class="skill-card"><h3>Generative AI</h3></li>
+          <li class="skill-card"><h3>Digital Productivity Tools</h3></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <article class="project">
+          <!-- PROJECT POSTER PLACEHOLDER: replace the div with
+               <img src="images/project-poster.jpg" alt="Poster for the task management project" class="poster-img"> -->
+          <div class="placeholder placeholder-poster" role="img" aria-label="Project poster placeholder">
+            <span>Project poster</span>
+            <small>Add images/project-poster.jpg</small>
+          </div>
+
+          <div class="project-body">
+            <p class="tag">Assigned mini-project</p>
+            <h3>Personalized Task Management to Increase Productivity</h3>
+            <p>
+              My app will highlight the priority that I, as a student, should give each day.
+              This will help me focus on my learning.
+            </p>
+            <p class="status">Status: Project work in progress. Features will be added here once they are built.</p>
+            <p>
+              <a class="btn btn-outline" href="https://github.com/DEVNANDINI2706" target="_blank" rel="noopener noreferrer">View GitHub profile</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- VIDEO PLACEHOLDER: when you have a project video, replace the div with
+             <video controls poster="images/video-poster.jpg">
+               <source src="videos/project-demo.mp4" type="video/mp4">
+               Your browser does not support the video tag.
+             </video> -->
+        <figure class="video-box">
+          <div class="placeholder placeholder-video" role="img" aria-label="Project video placeholder">
+            <span>Project video</span>
+            <small>Add videos/project-demo.mp4</small>
+          </div>
+          <figcaption>Project demo video (to be added)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <h2>Certifications</h2>
+        <div class="empty-state">
+          <p>No certifications have been added yet.</p>
+          <p class="muted">When you earn one, copy the block in the HTML comment below and fill in the real details.</p>
+        </div>
+        <!--
+          <article class="cert-card">
+            <h3>Certificate name</h3>
+            <p>Issued by: organisation name</p>
+            <p>Date: month year</p>
+          </article>
+        -->
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="contact-grid">
+          <div>
+            <p>You can find me on these profiles:</p>
+            <ul class="link-list">
+              <li><a href="https://github.com/DEVNANDINI2706" target="_blank" rel="noopener noreferrer">GitHub: DEVNANDINI2706</a></li>
+              <li><a href="https://www.linkedin.com/in/devnandini-soni-38332943b" target="_blank" rel="noopener noreferrer">LinkedIn: Devnandini Soni</a></li>
+            </ul>
+          </div>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <p class="demo-banner" role="note">
+              <strong>Demonstration only.</strong> This form is not connected to a database or email service yet.
+              Nothing you type is sent or saved.
+            </p>
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+            <span class="error" id="nameError" aria-live="polite"></span>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <span class="error" id="emailError" aria-live="polite"></span>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <span class="error" id="messageError" aria-live="polite"></span>
+
+            <button type="submit" class="btn btn-primary">Try the demo form</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Devnandini Soni &middot; B.Tech CSE, Indira University</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
